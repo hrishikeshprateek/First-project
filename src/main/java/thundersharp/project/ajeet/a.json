@@ -1,0 +1,21 @@
+[
+  {
+    "Name" : "Shailendra Kumar",
+    "age" : 75,
+    "wife" : "Kanak lata",
+    "children" : [
+      {
+        "Name" : "Sony"
+      },
+      {
+        "Name" : "Manisha"
+      }
+    ]
+  },
+  {
+
+  },
+  {
+
+  }
+]
